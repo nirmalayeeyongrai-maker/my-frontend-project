@@ -1,168 +1,411 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Agency Website Template - Easy Tutorials</title>
 
-    <link rel="stylesheet"
-          href="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/css/bootstrap.min.css">
-    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/js/bootstrap.min.js"></script>
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="Style.css">
+    <title>Household Waste Segregation Assistant</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    >
+
+    <!-- Your CSS goes AFTER Bootstrap -->
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-<section id="nav-bar">
 
-    <nav class="navbar navbar-expand-lg navbar-light">
-  <a class="navbar-brand" href="#banner"><img src="images/logo.png" alt="Logo"></a>
-  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-    <i class="fa fa-bars"></i>
-  </button>
-  <div class="collapse navbar-collapse" id="navbarNav">
-    <ul class="navbar-nav ml-auto">
-      <li class="nav-item">
-        <a class="nav-link" href="#banner">HOME</a>
-      </li>
-      <li class="nav-item">
-        <a class="nav-link" href="#services">SERVICES</a>
-      </li>
-      <li class="nav-item">
-        <a class="nav-link" href="#about-us">ABOUT US</a>
-      </li>
-      <li class="nav-item">
-        <a class="nav-link" href="#testimonials">TESTIMONIALS</a>
-      </li>
-      <li class="nav-item">
-        <a class="nav-link" href="#contact">CONTACT</a>
-      </li>
-    </ul>
-  </div>
-</nav>
-</section>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                EcoGuide
+            </a>
 
-<!--------------------banner section-------------------->
-<section id="banner">
-    <div class="container">
-        <div class="row">
-            <div class="col-md-6">
-                <p class="promo-title">BEST DIGITAL AGENCY</p>
-                <p>Subscribe Easy Tutorials YouTube Channel to watch more videos on website development, Digital Marketing, Wordpress and graphics Designing.</p>
-                <a href="#services"><i class="fa fa-play-circle-o play-btn" aria-hidden="true"></i>Watch Tutorials</a>
-            </div>
-        <div class="col-md-6 text-center">
-                <img src="images/home-illustration-transparent.png" class="img-fluid" alt="Team collaboration">
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu"
+                aria-controls="navbarMenu"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <div class="navbar-nav ms-auto">
+                    <a class="nav-link active" href="#home">Home</a>
+                    <a class="nav-link" href="#guide">Segregation Guide</a>
+                    <a class="nav-link" href="#schedule">Collection Schedule</a>
+                    <a class="nav-link" href="#hazardous">Special Waste</a>
+                </div>
             </div>
         </div>
-    </div>
-    <img src="images/wave 1.png" class="bottom-img" alt="">
-</section>
+    </nav>
 
-<!--------------------services section-------------------->
+    <!-- Main Content -->
+    <main class="container my-4" id="home">
 
-<section id="services">
-    <div class="container text-center">
-      <h1 class="title">WHAT WE DO?</h1>
-        <div class="row text-center">
-            <div class="col-md-4 services">
-                <img src="images/service1.png" class="service-img" alt="Growth marketing illustration">
-                <h4>Growth Marketing</h4>
-                <p>Subscribe Easy tutorials YouTube Channel to watch more videos on wesite development, Digital Marketing, WordPress and graphics Designing.</p>
-            </div>
-              <div class="col-md-4 services">
-                <img src="images/online Branding.png" class="service-img" alt="Online branding illustration">
-                <h4>Online Branding</h4>
-                <p>Subscribe Easy tutorials YouTube Channel to watch more videos on wesite development, Digital Marketing, WordPress and graphics Designing.</p>
-            </div>
+        <!-- Welcome Section -->
+        <section class="hero p-4 p-md-5 rounded-4 mb-4">
+            <p class="text-success fw-bold">SMART WASTE MANAGEMENT</p>
 
-            <div class="col-md-4 services">
-                <img src="images/animated ads.png" class="service-img" alt="Animated ads illustration">
-                <h4>Animated Ads</h4>
-                <p>Subscribe Easy tutorials YouTube Channel to watch more videos on wesite development, Digital Marketing, WordPress and graphics Designing.</p>
-            </div>
-        </div>
-        <a href="#services" class="btn btn-primary">All Services</a>
-    </div>
-</section>
-  <!------------About Us---------->
+            <h1>Household Waste Segregation Assistant</h1>
 
-  <section id="about-us">
-    <div class="container">
-      <h1 class="title text-center">WHY CHOOSE US ?</h1>
-      <div class="row">
-        <div class="col-md-6 about-us">
-          <p class="about-title">Why we're different</p>
-          <ul>
-            <li>Believe in doing business with honesty</li>
-            <li>Believe in doing business with honesty</li>
-            <li>Believe in doing business with honesty</li>
-            <li>Believe in doing business with honesty</li>
-            <li>Believe in doing business with honesty</li>
-            <li>Believe in doing business with honesty</li>
-            <li>Believe in doing business with honesty</li>
-          </ul>
-        </div>
-        <div class="col-md-6">
-            <img src="images/network.png" class="img-fluid" alt="Connected digital services">
-        </div>
-      </div>
-    </div>
-  </section>
-<!-- ------------Testimonials------------ -->
-<section id="testimonials">
-    <div class="container">
-        <h1 class="title text-center">WHAT CLIENTS SAY</h1>
-        <div class="row justify-content-center">
-            <div class="col-md-5 testimonials">
-                <p>Subscribe Easy tutorials YouTube Channel to watch more videos on wesite development, Digital Marketing, WordPress and graphics Designing.</p>
-                <img src="images/user1.png" alt="Agelina">
-                <p class="user-details"><b>Agelina</b><br> Co-founder at xyz</p>
-            </div>
-            <div class="col-md-5 testimonials">
-                <p>Subscribe Easy tutorials YouTube Channel to watch more videos on wesite development, Digital Marketing, WordPress and graphics Designing.</p>
-                <img src="images/user 2.png" alt="John Doe">
-                <p class="user-details"><b>John Doe</b><br> Director at xyz</p>
-            </div>
-        </div>
-    </div>
-</section>
-<!-- Social Media section-------------------->
-<section id="social-media">
-    <div class="container text-center">
-        <p>FIND US ON SOCIAL MEDIA</p>
-        <div class="social-icons">
-            <a href="#" aria-label="Facebook"><img src="images/facebook-icon.png" alt="Facebook"></a>
-            <a href="#" aria-label="Instagram"><img src="images/instagram-icon.png" alt="Instagram"></a>
-            <a href="#" aria-label="Twitter"><img src="images/twitter.png" alt="Twitter"></a>
-            <a href="#" aria-label="WhatsApp"><img src="images/watsapp-icon.png" alt="WhatsApp"></a>
-            <a href="#" aria-label="LinkedIn"><img src="images/linkedIn-icon.png" alt="LinkedIn"></a>
-            <a href="#" aria-label="Snapchat"><img src="images/snapchat-icon.png" alt="Snapchat"></a>
-        </div>
-    </div>
-</section>
-<!-------------------footer section ------------------->
-<section id="footer">
-    <img src="images/wave 2.png" class="footer-img" alt="">
-    <div class="container">
-        <div class="row">
-            <div class="col-md-4 footer-box" id="contact">
-                <img src="images/demo-logo.png" alt="Logo">
-                <p>Subscribe Easy tutorials YouTube Channel to watch more videos on wesite development, Digital Marketing, WordPress and graphics Designing. Press the bell icon to get notifiactions</p>
-            </div>
-      <div class="col-md-4 footer-box">
-        <p><b>CONTACT US</b></p>
-        <p><i class="fa fa-map-marker"></i> World Trade Centre, Bangalore</p>
-        <p><i class="fa fa-phone"></i> +1 0123456789</p>
-        <p><i class="fa fa-envelope-o"></i> xyz@gmail.com</p>
-    </div>
-    <div class="col-md-4 footer-box">
-        <p><b>SUBSCRIBE NEWSLETTER</b></p>
-        <input type="email" class="form-control" placeholder="Your Email">
-        <button type="button" class="btn btn-primary">Subcribe</button>
-    </div>
+            <p class="lead">
+                Not sure where your waste belongs?
+                Find the correct category and learn how to
+                prepare it for disposal.
+            </p>
+
+            <a href="#guide" class="btn btn-success">
+                Explore Waste Guide
+            </a>
+        </section>
+
+        <!-- Search Section -->
+        <section class="mb-5" id="guide">
+            <h2>Find Your Waste Item</h2>
+
+            <p>
+                Search for a household item or browse the examples below.
+            </p>
+
+            <label for="wasteSearch" class="form-label">
+                Enter a waste item
+            </label>
+
+            <input
+                type="search"
+                id="wasteSearch"
+                class="form-control form-control-lg"
+                placeholder="Try banana peel, bottle, battery..."
+
+                <div class="mt-3 mb-4">
+    <label for="wastePhoto" class="form-label fw-bold">
+        Or upload a photo of your waste item
+    </label>
+
+    <input
+        type="file"
+        id="wastePhoto"
+        class="form-control"
+        accept="image/*"
+    >
+
+    <img
+        id="photoPreview"
+        alt="Preview of the selected waste item"
+        class="img-fluid rounded mt-3"
+        style="max-height: 250px; display: none;"
+    >
+
+    <p class="small text-muted mt-2">
+        Upload a photo to view it alongside the waste guide.
+        The prototype does not automatically recognize items in photos.
+    </p>
 </div>
-<hr>
-<p class="copyright">Website Crafted by Easy Tutorials</p>
+            >
+
+            <div class="d-flex flex-wrap gap-2 my-3">
+                <button class="btn btn-outline-success filter-btn"
+                    data-category="all">All Items</button>
+
+                <button class="btn btn-outline-success filter-btn"
+                    data-category="organic">Organic</button>
+
+                <button class="btn btn-outline-success filter-btn"
+                    data-category="recyclable">Recyclable</button>
+
+                <button class="btn btn-outline-success filter-btn"
+                    data-category="residual">Residual</button>
+
+                <button class="btn btn-outline-success filter-btn"
+                    data-category="hazardous">Hazardous</button>
             </div>
-        </div>
-    </div>
+
+            <div class="row g-3" id="wasteItems">
+
+                <div class="col-md-6 col-lg-4 waste-card"
+                    data-category="organic"
+                    data-search="banana peel fruit food scraps">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <div class="item-icon" aria-hidden="true">🍌</div>
+                            <h3 class="h5">Banana Peel</h3>
+                            <span class="category-label organic-label">
+                                Organic Waste
+                            </span>
+                            <p class="mt-3">
+                                <strong>Prepare:</strong>
+                                Keep food scraps separate from plastic
+                                and other non-organic materials.
+                            </p>
+                            <button class="btn btn-success btn-sm detail-btn"
+                                data-item="Banana Peel">
+                                View Instructions
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 waste-card"
+                    data-category="recyclable"
+                    data-search="plastic bottle water bottle container">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <div class="item-icon" aria-hidden="true">🧴</div>
+                            <h3 class="h5">Plastic Bottle</h3>
+                            <span class="category-label recyclable-label">
+                                Recyclable, if accepted locally
+                            </span>
+                            <p class="mt-3">
+                                <strong>Prepare:</strong>
+                                Empty, rinse if needed, and follow
+                                local recycling instructions.
+                            </p>
+                            <button class="btn btn-success btn-sm detail-btn"
+                                data-item="Plastic Bottle">
+                                View Instructions
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 waste-card"
+                    data-category="recyclable"
+                    data-search="paper cardboard newspaper">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <div class="item-icon" aria-hidden="true">📦</div>
+                            <h3 class="h5">Paper and Cardboard</h3>
+                            <span class="category-label recyclable-label">
+                                Recyclable, if accepted locally
+                            </span>
+                            <p class="mt-3">
+                                <strong>Prepare:</strong>
+                                Keep clean and dry. Remove food
+                                contamination before recycling.
+                            </p>
+                            <button class="btn btn-success btn-sm detail-btn"
+                                data-item="Paper and Cardboard">
+                                View Instructions
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 waste-card"
+                    data-category="residual"
+                    data-search="used tissue dirty tissue">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <div class="item-icon" aria-hidden="true">🧻</div>
+                            <h3 class="h5">Used Tissue</h3>
+                            <span class="category-label residual-label">
+                                Usually Residual Waste
+                            </span>
+                            <p class="mt-3">
+                                <strong>Prepare:</strong>
+                                Dispose of used tissue according
+                                to local waste collection guidance.
+                            </p>
+                            <button class="btn btn-success btn-sm detail-btn"
+                                data-item="Used Tissue">
+                                View Instructions
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 waste-card"
+                    data-category="hazardous"
+                    data-search="battery batteries used cell">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <div class="item-icon" aria-hidden="true">🔋</div>
+                            <h3 class="h5">Used Battery</h3>
+                            <span class="category-label hazardous-label">
+                                Special Handling
+                            </span>
+                            <p class="mt-3">
+                                <strong>Prepare:</strong>
+                                Keep separate from ordinary waste
+                                and take it to an approved collection point.
+                            </p>
+                            <button class="btn btn-success btn-sm detail-btn"
+                                data-item="Used Battery">
+                                View Instructions
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 waste-card"
+                    data-category="hazardous"
+                    data-search="medicine medication expired tablets">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <div class="item-icon" aria-hidden="true">💊</div>
+                            <h3 class="h5">Expired Medicine</h3>
+                            <span class="category-label hazardous-label">
+                                Special Handling
+                            </span>
+                            <p class="mt-3">
+                                <strong>Prepare:</strong>
+                                Ask a pharmacy or authorized collection
+                                service about safe disposal.
+                            </p>
+                            <button class="btn btn-success btn-sm detail-btn"
+                                data-item="Expired Medicine">
+                                View Instructions
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <p id="noResults" class="alert alert-warning mt-3" hidden>
+                No matching items found. Try another search or browse
+                the waste categories.
+            </p>
+        </section>
+
+        <!-- Instruction Details -->
+        <section class="mb-5" id="instructions">
+            <h2>Waste Disposal Instructions</h2>
+
+            <div class="instruction-box">
+                <h3 class="h5" id="detailTitle">
+                    Select an item to see its instructions
+                </h3>
+
+                <p id="detailText">
+                    Choose View Instructions on any item above to
+                    learn its category, preparation steps, and
+                    disposal advice.
+                </p>
+
+                <button id="saveInstruction" class="btn btn-outline-success">
+                    Save Instruction
+                </button>
+
+                <button id="shareInstruction" class="btn btn-outline-primary">
+                    Share Instruction
+                </button>
+
+                <p id="actionMessage" class="mt-2" aria-live="polite"></p>
+            </div>
+        </section>
+
+        <!-- Collection Schedule -->
+        <section class="mb-5" id="schedule">
+            <h2>Waste Collection Schedule</h2>
+
+            <p>
+                Check your local collection days and follow the
+                schedule provided by your municipality.
+            </p>
+
+            <div class="table-responsive">
+                <table class="table table-bordered">
+                    <thead class="table-success">
+                        <tr>
+                            <th scope="col">Waste Type</th>
+                            <th scope="col">Collection Day</th>
+                            <th scope="col">Preparation</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Organic Waste</td>
+                            <td>Confirm locally</td>
+                            <td>Use a suitable container</td>
+                        </tr>
+                        <tr>
+                            <td>Recyclables</td>
+                            <td>Confirm locally</td>
+                            <td>Keep clean and separate</td>
+                        </tr>
+                        <tr>
+                            <td>Residual Waste</td>
+                            <td>Confirm locally</td>
+                            <td>Secure in a suitable bag</td>
+                        </tr>
+                        <tr>
+                            <td>Hazardous Waste</td>
+                            <td>Special collection point</td>
+                            <td>Follow authorized instructions</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p class="small text-muted">
+                The schedule above is a placeholder. Replace it with
+                verified collection days and locations for your area.
+            </p>
+        </section>
+
+        <!-- Hazardous Waste -->
+        <section class="mb-5" id="hazardous">
+            <div class="alert alert-warning">
+                <h2 class="h4">Special Handling for Hazardous Waste</h2>
+
+                <p>
+                    Batteries, chemicals, expired medicines, and
+                    electronic waste may require special collection.
+                    Do not mix them with ordinary household waste.
+                </p>
+
+                <p class="mb-0">
+                    Follow local authority guidance and never mix
+                    household chemicals.
+                </p>
+            </div>
+        </section>
+
+        <!-- Mistake Recovery -->
+        <section class="mb-5" id="feedback">
+            <h2>Unsure About an Item?</h2>
+
+            <p>
+                It is okay to be unsure. Search another item or
+                ask your local waste-management service to confirm
+                the correct category.
+            </p>
+
+            <label for="feedbackText" class="form-label">
+                Tell us which item needs clarification
+            </label>
+
+            <textarea id="feedbackText" class="form-control"
+                rows="3" placeholder="Describe the item..."></textarea>
+
+            <button id="feedbackBtn" class="btn btn-success mt-2">
+                Prepare Question
+            </button>
+
+            <p id="feedbackMessage" class="mt-2" aria-live="polite"></p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-3">
+        <p class="mb-1">Household Waste Segregation Assistant</p>
+        <small>Helping households make better waste decisions.</small>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Your JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
